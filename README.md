@@ -106,3 +106,9 @@ If this project helps you build with Rokid glasses, you can support it here:
 <p align="center">
   <a href="https://ko-fi.com/anezium"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Ko--fi-anezium-ff5e5b?style=for-the-badge&logo=kofi&logoColor=ffffff"></a>
 </p>
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+
+Contributions are accepted under the same license (Apache-2.0, section 5) — no CLA required.
